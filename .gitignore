@@ -1,6 +1,11 @@
+# Ignore datasets
 *.csv
-*.zip
 *.xlsx
 *.parquet
-data/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
 
